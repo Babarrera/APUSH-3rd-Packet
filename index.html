@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APUSH Notes Repository</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a69bd);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #4a69bd;
+            padding-bottom: 0.5rem;
+            margin: 2rem 0 1rem;
+        }
+        
+        h3 {
+            color: #3c6382;
+            margin: 1.5rem 0 0.8rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ecf0f1;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .note-section {
+            margin-bottom: 1.5rem;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 1.2rem;
+        }
+        
+        li {
+            margin-bottom: 0.8rem;
+            position: relative;
+        }
+        
+        li:before {
+            content: "·";
+            font-size: 1.5rem;
+            position: absolute;
+            left: -1rem;
+            top: -0.4rem;
+            color: #4a69bd;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        .comparison-table th, .comparison-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .comparison-table th {
+            background-color: #4a69bd;
+            color: white;
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        .reading-guide-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        .reading-guide-table th, .reading-guide-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .reading-guide-table th {
+            background-color: #3c6382;
+            color: white;
+        }
+        
+        .key-concept {
+            background-color: #eaf0f6;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        
+        .summary-box {
+            background-color: #eaf7ee;
+            padding: 1.5rem;
+            border-left: 5px solid #2ecc71;
+            border-radius: 4px;
+            margin: 1.5rem 0;
+        }
+        
+        .big-idea {
+            background-color: #ffeaa7;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            font-weight: bold;
+        }
+        
+        .colonization-type {
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 5px solid #3498db;
+        }
+        
+        .colonization-type h3 {
+            color: #2980b9;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .highlight {
+            background-color: #fff8e1;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 1.5rem;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>APUSH Notes Repository</h1>
+        <p class="subtitle">Complete collection of study materials for AP US History</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>European Colonization Efforts</h2>
+            
+            <div class="colonization-type">
+                <h3>Spanish</h3>
+                <div class="note-section">
+                    <ul>
+                        <li><strong>Earliest Efforts:</strong> The Spanish were the first to arrive with Columbus. Their efforts quickly evolved from exploration to full-scale conquest and empire-building, as seen in the conquests of the Aztec and Inca empires. Early expeditions into North America (e.g., Ponce de León, de Soto, Coronado) were driven by rumors of golden cities but ultimately failed to find another wealthy empire.</li>
+                        <li><strong>Economic Reasons:</strong> The primary economic motive was the search for precious metals, especially gold and silver. The text states they failed to find valuable spices but that "new tropical crops more than compensated," leading to profitable industries based on tobacco, vanilla, chocolate, and cotton. They also established plantation economies (noted by the forced resettlement of 125,000 African slaves).</li>
+                        <li><strong>Other Motives:</strong> While not explicitly stated in this excerpt, the Spanish effort was deeply intertwined with a desire to spread Christianity and convert native populations. The structure of their empire ("highly centralized and bureaucratic") also points to a motive of glory and expanding imperial power for the Spanish monarchy.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="colonization-type">
+                <h3>French</h3>
+                <div class="note-section">
+                    <ul>
+                        <li><strong>Earliest Efforts:</strong> France's first attempts were to plant settlements in Brazil and Florida, but they were thwarted by the Spanish. They then concentrated on the North Atlantic. Their early efforts, led by explorers like Verrazano and Cartier, were focused on finding a Northwest Passage to Asia and establishing a fur trade with Native Americans.</li>
+                        <li><strong>Economic Reasons:</strong> The dominant economic motive was the fur trade. The text explains that European fur supplies were depleted and North American furs "filled an important demand and produced high profits." This commerce, rather than conquest, defined their early interactions.</li>
+                        <li><strong>Other Motives:</strong> The first actual colonization attempts were motivated by religious conflict. French Huguenots (Protestants) established colonies at Parris Island and Fort Caroline as a religious refuge from persecution in Catholic France.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="colonization-type">
+                <h3>English</h3>
+                <div class="note-section">
+                    <ul>
+                        <li><strong>Earliest Efforts:</strong> England was slower to start, with early voyages of exploration like John Cabot's going largely unfollowed. Their first serious colonizing ventures came later in the 16th century with Humphrey Gilbert's claim in Newfoundland and Walter Raleigh's failed Roanoke colony.</li>
+                        <li><strong>Economic Reasons:</strong> Early economic activities included John Hawkins's slave-trading voyages and Francis Drake's raids on Spanish ports and fleets, which were highly lucrative. The enclosures and social dislocation in England also created a push factor, as colonizers like Raleigh sought to settle homeless English families on new land, similar to what was done in Ireland.</li>
+                        <li><strong>Other Motives:</strong> Their efforts were heavily influenced by political and religious rivalry with Catholic Spain. England's own Protestant Reformation under Henry VIII and Elizabeth I set the stage for this conflict. Furthermore, the English approach to colonization was shaped by their brutal experience in Ireland, leading to a model of conquest and domination of native peoples, whom they viewed as "savages," rather than inclusion or trade.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="summary-box">
+                <p><strong>Summary:</strong> The European nations' efforts stemmed from a search for new sources of wealth (Spanish gold, French furs, English trade and land), economic and military competition (especially English vs. Spanish conflict), and a desire to spread Christianity (Spanish Catholicism, French Protestant refuge).</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Historical Debates: Sepúlveda vs. Las Casas</h2>
+            
+            <div class="two-column">
+                <div>
+                    <h3>Juan Ginés de Sepúlveda: "The Indians Are Natural Slaves"</h3>
+                    <div class="note-section">
+                        <p><strong>Three Reasons He Gives to Back Up His Claim:</strong></p>
+                        <ol>
+                            <li><strong>Intellectual and Moral Inferiority:</strong> Sepúlveda argues that Indians are as inferior to Spaniards "as children to adults, or women to men." He uses Aristotle's concept of "natural slaves," claiming they lack the prudence, skill, virtues, and humanity of Europeans and are therefore naturally suited to be ruled by their superiors.</li>
+                            <li><strong>Savage and Inhumane Practices:</strong> He points to specific cultural practices to justify his view of their barbarism, notably cannibalism ("eat human flesh") and waging ferocious wars. For Sepúlveda, these behaviors are proof of their intemperance and cruelty, placing them on a lower rung of humanity.</li>
+                            <li><strong>Lack of Civil Liberty and Private Property:</strong> He claims that Indian societies, like the Aztecs, possess no individual liberty or private property ("no one possesses anything individually"). He argues that because everything belongs to their rulers and they serve "voluntarily," it is a "definite sign of the service and base soul of these barbarians," proving they are "born to slavery and not to civic and liberal life."</li>
+                        </ol>
+                        <p><strong>Something Motivating His Speech Not Outright Said:</strong> Sepúlveda's argument strongly supports the economic and political interests of the Spanish colonists (encomenderos). By justifying conquest and enslavement as not only legal but natural and righteous, he provides an ideological foundation for the colonists to continue exploiting Indian labor and wealth. His speech is motivated by a desire to maintain the colonial system that benefited the conquerors economically.</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3>Bartolomé de Las Casas: "The Indians Are Our Brothers"</h3>
+                    <div class="note-section">
+                        <p><strong>Three Reasons He Gives to Back Up His Claim:</strong></p>
+                        <ol>
+                            <li><strong>Sophisticated Societies and Governance:</strong> Las Casas directly counters Sepúlveda by arguing that Indian societies had "properly organized states, wisely ordered by excellent laws, religion, and custom." He states they lived in "populous cities," administered justice, and governed affairs of peace and war, with laws that "at very many points surpass ours." This proves they are fully capable of reason and self-government.</li>
+                            <li><strong>Capacity for Reason and Conversion:</strong> He asserts that Indians are "not ignorant, inhuman, or bestial" but are "easy to teach and very talented in learning all the liberal arts." He argues that true conversion to Christianity cannot be achieved through force and violence ("thieves, cut-throats, and cruel plunderers") but must be accomplished through peaceful teaching and example.</li>
+                            <li><strong>Shared Humanity and Christian Brotherhood:</strong> This is his central moral argument. He declares, "The Indians are our brothers, and Christ has given his life for them." This frames the debate not in terms of politics or philosophy, but in fundamental Christian morality. Persecuting them is thus an offense against God and a betrayal of Christian duty.</li>
+                        </ol>
+                        <p><strong>Something Motivating His Speech Not Outright Said:</strong> Las Casas was motivated by a deep religious conviction and a conscience horrified by the brutal realities of the conquest. While he uses logical and philosophical arguments, his primary drive appears to be a moral and spiritual outrage at the immense suffering and genocide he witnessed. His speech is also likely motivated by a desire to assert the authority of the Church and Crown over the colonists in the New World, aiming to control the power of the encomenderos and ensure that colonization served evangelical and royal goals, not just the greed of the settlers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Colonial Comparison Chart</h2>
+            <table class="comparison-table">
+                <tr>
+                    <th>Colony</th>
+                    <th>When?</th>
+                    <th>Where?</th>
+                    <th>Goals?</th>
+                    <th>Economic Motivation?</th>
+                    <th>1 Example of Interactions with Native Americans</th>
+                </tr>
+                <tr>
+                    <td>3.1.1 New Mexico</td>
+                    <td>1598 onward</td>
+                    <td>Upper Rio Grande Valley (present-day New Mexico); capital at Santa Fé (founded 1609).</td>
+                    <td>To find gold and convert Native Americans to Christianity (mining "both gold and souls").</td>
+                    <td>The search for rich mines and another Aztec empire. After this failed, it was subsidized by the Spanish monarchy as a missionary colony.</td>
+                    <td>Conquest and Brutality: Juan de Oñate laid siege to the Pueblo town of Acoma. After a fierce battle, the Spanish killed 800 inhabitants, enslaved 500, and amputated one foot from each surviving warrior as punishment.</td>
+                </tr>
+                <tr>
+                    <td>3.1.2 New France</td>
+                    <td>1608 onward</td>
+                    <td>St. Lawrence River Valley (Québec), Great Lakes, and Mississippi watershed.</td>
+                    <td>To monopolize the northern fur trade through commerce and alliance.</td>
+                    <td>The lucrative fur trade, especially beaver pelts.</td>
+                    <td>Alliance and Commerce: Samuel de Champlain forged a military and trade alliance with the Huron Indians and joined them in war against their enemies, the Five Nation Iroquois Confederacy, to secure their role as trading partners.</td>
+                </tr>
+                <tr>
+                    <td>3.1.3 New Netherland</td>
+                    <td>1609 onward</td>
+                    <td>Hudson and Delaware River Valleys; main settlements at New Amsterdam (Manhattan) and Fort Orange (Albany).</td>
+                    <td>To establish a profitable fur trading network as part of the Dutch West India Company's global commercial empire.</td>
+                    <td>Profit from the fur trade and commerce.</td>
+                    <td>Commercial and Military Alliance: The Dutch West India Company negotiated a commercial alliance with the Five Nation Iroquois Confederacy, supplying them with guns. The Iroquois then launched wars against other tribes (like the Huron) to control the fur trade and become middlemen for the Dutch.</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Reading Guide (completed chart)</h2>
+            <table class="reading-guide-table">
+                <tr>
+                    <th>Section</th>
+                    <th>Main Idea Sentence</th>
+                    <th>BOLD Word Definition</th>
+                    <th>Interesting Supporting Detail</th>
+                </tr>
+                <tr>
+                    <td>3.2.1 Jamestown and the Powhatan Confederacy</td>
+                    <td>The survival of the Jamestown colony depended on a fraught and ultimately violent relationship with the powerful Powhatan Confederacy, which began with an alliance for trade but quickly turned into a war of exclusion.</td>
+                    <td>Protracted war means a war that is prolonged or extended over a long period of time.</td>
+                    <td>During the "starving time" winter of 1609-1610, desperate colonists resorted to cannibalism to survive, reducing their numbers from 500 to 60.</td>
+                </tr>
+                <tr>
+                    <td>3.2.2 Tobacco, Expansion, and Warfare</td>
+                    <td>The cultivation of tobacco as a cash crop dictated Virginia's development, leading to a system of headright grants that encouraged immigration and land expansion, which in turn fueled continued warfare and the exclusion of Native Americans.</td>
+                    <td>A headright grant was a system where a colonist received a grant of land (usually 50 acres) for each person whose passage to the colony they paid for.</td>
+                    <td>The demand for tobacco was so high that by the 1670s, Maryland's English population, modeled on Virginia's system, had grown to over 15,000 people.</td>
+                </tr>
+                <tr>
+                    <td>3.2.4 Community Life in the Chesapeake</td>
+                    <td>Chesapeake society was characterized by a harsh, male-dominated, and often deadly plantation economy reliant on indentured servants, resulting in a dispersed, crude, and slow-to-develop community life compared to England.</td>
+                    <td>An indentured servant was a person who contracted to work for a master for a set period of time (typically 4-7 years) in exchange for payment of their passage to the New World.</td>
+                    <td>Due to a severe gender imbalance, free unmarried women in the Chesapeake were so scarce that they often married very quickly after arriving and could negotiate shrewd remarriage agreements for a larger share of a deceased husband's estate.</td>
+                </tr>
+                <tr>
+                    <td>3.3.1 Puritanism</td>
+                    <td>Puritanism, an influential reform movement within the English church, grew in opposition to the crown due to political and religious persecution, which became the primary catalyst for their mass migration to North America.</td>
+                    <td>Puritans were English followers of John Calvin who wished to "purify" the Church of England of its remaining Catholic traditions and place reformed Christian congregations at the core of communities.</td>
+                    <td>King Charles I repressed Puritans by dismissing Parliament in 1629, which convinced many that emigration was the only way to protect their congregations and beliefs.</td>
+                </tr>
+                <tr>
+                    <td>3.3.3 Mass. Bay Colony</td>
+                    <td>The Massachusetts Bay Colony was established by Puritans as a religious and political model society based on their faith, and they quickly developed a representative political system that expanded voting rights to many male church members.</td>
+                    <td>Freemen were male heads of households who were also full members of the Puritan church, and they were granted the right to vote and participate in the colony's government.</td>
+                    <td>The colony's leadership transferred the company charter from England to America, which allowed them unprecedented self-governance free from direct English control.</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>APUSH Key Concept 2.2</h2>
+            
+            <div class="key-concept">
+                <h3>Summary of Key Concept 2.2</h3>
+                <div class="big-idea">
+                    <p>Big Idea: The British colonies developed a unique American identity through exchanges with Great Britain. These exchanges encouraged both stronger bonds (continuity) and resistance to Britain's control (change).</p>
+                </div>
+                
+                <p><strong>Key Questions:</strong></p>
+                <ul>
+                    <li>How did colonists develop an identity? Through transatlantic exchanges, the Enlightenment, the Great Awakening, and the experience of self-government, which often conflicted with British control.</li>
+                    <li>What impact did religion have? Religious diversity (pluralism) and the First Great Awakening challenged traditional authority and encouraged a questioning attitude that extended to government.</li>
+                    <li>Why did slavery develop? Due to large amounts of farmland, high European demand for goods like tobacco, and a shortage of indentured servants after events like Bacon's Rebellion (1676).</li>
+                    <li>How did Africans resist? Through overt rebellion (e.g., Stono Rebellion) and covert means like working slowly, breaking tools, running away, and maintaining autonomous family structures, culture, and religion.</li>
+                </ul>
+            </div>
+            
+            <h3>Guided Notes Answers</h3>
+            <div class="note-section">
+                <p><strong>What does this key concept "scream"?</strong> <span class="highlight">Change and Continuity.</span> The exchanges encouraged both stronger bonds with Britain (continuity) and resistance to Britain's control (change).</p>
+                
+                <p><strong>Circle/Highlight Anglicization please. Know that word.</strong> <span class="highlight">Anglicization</span> means the process of the colonies adopting more English norms and customs over time.</p>
+                
+                <p><strong>What is the goal of mercantilism?</strong> The goal of mercantilism is for the colonies to exist for the economic benefit of the mother country (Great Britain). This was enforced through laws like the Navigation Acts.</p>
+                
+                <p><strong>What was another colonial good that was in high demand in Europe?</strong> While tobacco is heavily emphasized, other goods like sugar (from the West Indies) and fur are also mentioned as goods demanded in Europe.</p>
+            </div>
+            
+            <h3>Filled-In Guided Notes Structure</h3>
+            <div class="note-section">
+                <p><strong>Key Concept 2.2,I</strong> "Transatlantic commercial, religious, philosophical, and political exchanges led residents of the British colonies to evolve in their political and cultural attitudes as they became increasingly tied to Britain and one another."</p>
+                
+                <p><strong>A)</strong> Diverse religious and ethnic groups (Catholics, Quakers, Puritans, etc.) led to...</p>
+                <ul>
+                    <li>Pluralism - multiple groups existing together.</li>
+                    <li>Which were strengthened by:
+                        <ul>
+                            <li>The First Great Awakening (Edwards and Whitefield - led to increase in conversions, new branches of Christianity).</li>
+                            <li>The Enlightenment - questioning of government (Locke - natural rights; Montesquieu - separation of powers).</li>
+                        </ul>
+                    </li>
+                </ul>
+                
+                <p><strong>B)</strong> How did the British colonies experience Anglicization (using more English norms and customs) over time?</p>
+                <ul>
+                    <li>Colonial governments were based on English models.</li>
+                    <li>Frequent contact with Britain via transatlantic print culture - spread of ideas, and goods via trade and newspapers.</li>
+                    <li>Spread of Protestant evangelicalism - George Whitefield, from England, and others traveled across the colonies to spread his message.</li>
+                </ul>
+                
+                <p><strong>C)</strong> The British sought to increase control of Its colonies through its pursuit of mercantilism.</p>
+                <ul>
+                    <li>Conflicts with colonists and Natives led to erratic (or inconsistent) enforcement.</li>
+                    <li>Britain sought to limit colonial expansion to limit conflict with Natives (especially post 7 Years' War-1763).</li>
+                    <li>Navigation Acts - required colonists to export specific goods only to England or English colonies - tobacco. Led to widespread smuggling from colonial merchants.</li>
+                    <li>Dominion of New England - combined Massachusetts with the rest of New England, and later New Jersey and New York. Assemblies were eliminated and a new governor was appointed - Sir Edmund Andros - who was very unpopular.</li>
+                </ul>
+                
+                <p><strong>D)</strong> Colonial resistance to the British stemmed from:</p>
+                <ul>
+                    <li>Colonial self-government - Colonists (white, land-owning men in most cases) were able to vote for colonial representatives; had no say in Parliament.</li>
+                    <li>Ideas of liberty - Colonists saw themselves as British and wanted the same rights.</li>
+                    <li>Enlightenment - Challenged traditional ideas of government; encouraged limiting the power of government.</li>
+                    <li>Religious Independence and diversity - First Great Awakening challenged traditional church authority; led to challenging authority in other areas (government).</li>
+                    <li>Perceived corruption in the imperial system. Corrupt rulers like Sir Edmond Andros of the Dominion of New England; he eliminated colonial assemblies.</li>
+                </ul>
+                
+                <p><strong>Key Concept 2.2,II</strong> "Like other European empires in the Americas that participated in the Atlantic slave trade, the English colonies developed a system of slavery that reflected the specific economic, demographic, and geographic characteristics of those colonies."</p>
+                
+                <p><strong>A)</strong> Why did all the British colonies participate in the slave trade to some degree?</p>
+                <ul>
+                    <li>Large amounts of farmland.</li>
+                    <li>High demand in Europe for colonial goods, particularly tobacco.</li>
+                    <li>Shortage of Indentured servants, especially post- Bacon's Rebellion.</li>
+                </ul>
+                
+                <p><strong>Where was slavery found In the British colonies?</strong></p>
+                <ul>
+                    <li>Small farms in New England had some slaves.</li>
+                    <li>Port cities in the north and south.</li>
+                    <li>Plantations in the Chesapeake (MD and VA) and the South (NC, SC, GA).</li>
+                    <li>Most African slaves were sent to the Caribbean / West Indies.</li>
+                </ul>
+                
+                <p><strong>B)</strong> Impact of slavery in the south:</p>
+                <ul>
+                    <li>Emergence of a strict racial system.</li>
+                    <li>Prohibition of Interracial relationships (again, contrast with Spanish colonies).</li>
+                    <li>Children of mothers that were slaves were enslaved (didn't matter who the father was).</li>
+                </ul>
+                
+                <p><strong>C)</strong> Africans resisted slavery and sought to maintain some levels of autonomy (family, culture, religion). How did Africans resist slavery?</p>
+                <ul>
+                    <li>Overtly - through rebellion (Stono Rebellion 1739).</li>
+                    <li>Covertly - working slowly, faking illness, breaking tools, running away.</li>
+                    <li>Maintained autonomy through family (surrogate families), culture (new language, music), and religion (combining African beliefs with Christianity).</li>
+                </ul>
+            </div>
+            
+            <h3>Answer to the Short Answer Question</h3>
+            <div class="note-section">
+                <p><strong>A)</strong> Briefly explain one reason for the rise of African slavery in the British colonies. There was a high demand in Europe for colonial goods, such as tobacco. This created a massive need for labor on large farms and plantations to meet this economic demand.</p>
+                
+                <p><strong>B)</strong> Briefly explain one impact of the rise of African slavery in the British colonies on Africans. The rise of slavery led to the creation of a strict racial caste system. This system included laws that enslaved children based on the status of their mother and prohibited interracial relationships, legally cementing their status as property.</p>
+                
+                <p><strong>C)</strong> Briefly explain one way African slaves resisted slavery. One way Africans resisted was through covert, or hidden, actions. This included tactics like working slowly, deliberately breaking tools, feigning illness, and attempting to run away from their enslavers.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>APUSH Review: Spanish, English, French, and Dutch Colonization (Periods 1 and 2)</h2>
+            
+            <div class="big-idea">
+                <p>Big Idea Questions & Exam Relevance</p>
+                <p>This topic is a high-potential short answer or essay question. Key themes to understand are:</p>
+                <ul>
+                    <li>Similarities and Differences: Among the European powers in their goals, characteristics, and interactions with Native Americans.</li>
+                    <li>Impacts: The effects each European power had on North America and its inhabitants.</li>
+                    <li>The Columbian Exchange: Its transformative impact on both the Americas and Europe.</li>
+                </ul>
+            </div>
+            
+            <h3>Reasons for European Exploration</h3>
+            <div class="note-section">
+                <ul>
+                    <li>The 3 G's: Gold (wealth, power, status), Glory (power and status), and God (spread of Christianity).</li>
+                    <li>Technological Improvements: The sextant (for navigation) and the caravel (a faster ship) enabled longer voyages.</li>
+                </ul>
+            </div>
+            
+            <h3>Interactions with Natives</h3>
+            <div class="note-section">
+                <p>A source of conflict due to fundamental differences:</p>
+                <ul>
+                    <li>European View: Saw Natives as "uncivilized," "savages," and "barbaric."</li>
+                    <li>Land Ownership: Natives saw land as communal; Europeans saw it as individual property.</li>
+                    <li>Other Differences: Clashing views on family, gender roles, and religion.</li>
+                </ul>
+            </div>
+            
+            <h3>Spanish Colonization</h3>
+            <div class="note-section">
+                <ul>
+                    <li>Settled: South America and the Southwestern U.S.</li>
+                    <li>Focus: Extraction of precious metals (gold and silver).</li>
+                    <li>Key Figures:
+                        <ul>
+                            <li>Hernan Cortés: Conquered the Aztecs (1519).</li>
+                            <li>Francisco Pizarro: Conquered the Incas.</li>
+                        </ul>
+                    </li>
+                    <li>Columbian Exchange: The transfer of goods, people, ideas, and diseases across the Atlantic.
+                        <ul>
+                            <li>Impact on Americas: Disease drastically decreased native populations (up to 90%); livestock and guns altered hunting/warfare (e.g., horses transformed Plains Indian culture).</li>
+                            <li>Impact on Europe: New crops (potatoes, maize) increased population; new wealth led to capitalism and the decline of feudalism.</li>
+                        </ul>
+                    </li>
+                    <li>Society:
+                        <ul>
+                            <li>Sought tight control from the Crown.</li>
+                            <li>Most settlers were men, leading to racially mixed populations and a caste system:
+                                <ul>
+                                    <li>Mestizo: Mixed Spanish and Native ancestry.</li>
+                                    <li>Mulatto: Mixed Spanish and African ancestry.</li>
+                                </ul>
+                            </li>
+                            <li>Encomienda System: Royal land grants where settlers promised to Christianize Natives in exchange for their labor (a form of slavery).</li>
+                        </ul>
+                    </li>
+                    <li>Debates & Rebellion:
+                        <ul>
+                            <li>Juan de Sepúlveda: Argued for harsh treatment of Natives.</li>
+                            <li>Bartolomé de Las Casas: Advocated for better treatment; his writings created the "Black Legend" (idea of Spain as a brutal colonizer) and helped end the encomienda system.</li>
+                            <li>Pueblo Revolt (1680): Successful revolt that drove Spanish out of New Mexico for 12 years. When Spain returned, they were more accommodating of Native culture.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <h3>English Colonization</h3>
+            <div class="note-section">
+                <ul>
+                    <li>First Settlement: Jamestown (1607).</li>
+                    <li>Model: Applied harsh tactics previously used in Ireland against the Irish. Natives were seen as "savages" and excluded from English settlements.</li>
+                    <li>Settlers: Sent large numbers of both men and women.</li>
+                    <li>Focus: Agriculture.</li>
+                    <li>Relations with Natives: Hostile and conflict-ridden.</li>
+                </ul>
+                
+                <p><strong>The Three Colonial Regions:</strong></p>
+                <ol>
+                    <li><strong>New England</strong> (e.g., Massachusetts, Rhode Island)
+                        <ul>
+                            <li>Settlers: Puritans seeking a community of "like-minded believers."</li>
+                            <li>John Winthrop's "City upon a hill" speech described a model society.</li>
+                            <li>Economy: Mixed agriculture and commerce.</li>
+                            <li>Society: Not tolerant; dissenters like Roger Williams and Anne Hutchinson were banished.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Middle Colonies</strong> (e.g., Pennsylvania, New York)
+                        <ul>
+                            <li>Characteristics: Most diverse religiously, ethnically, and demographically.</li>
+                            <li>Settlers: Immigrants from across Europe (e.g., Germany).</li>
+                            <li>Pennsylvania: Founded by William Penn as a "holy experiment" in religious toleration.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Southern Colonies</strong> (e.g., Virginia, Maryland, South Carolina)
+                        <ul>
+                            <li>Chesapeake (VA/MD): Focus on tobacco. Labor shifted from indentured servants to African slavery after Bacon's Rebellion.</li>
+                            <li>South Carolina & West Indies: Focus on rice and sugar. Slaves constituted most of the population.</li>
+                        </ul>
+                    </li>
+                </ol>
+                
+                <ul>
+                    <li>Government: Colonies had representative assemblies (e.g., Virginia House of Burgesses, town meetings).</li>
+                    <li>Economic Policy: Mercantilism—colonies existed for the economic benefit of England (provide raw materials, be a market for goods).
+                        <ul>
+                            <li>Navigation Acts: Laws forcing colonies to trade only with England. Colonists often smuggled to get around them.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <h3>French Colonization</h3>
+            <div class="note-section">
+                <ul>
+                    <li>Settled: Canada (e.g., Quebec, founded 1608) and Louisiana.</li>
+                    <li>Settlers: Mostly men.</li>
+                    <li>Intermarriage: Accepted, leading to Métis (children of French & Native ancestry).</li>
+                    <li>Focus: Fur trade. Developed friendly relations and alliances with Natives.
+                        <ul>
+                            <li>Coureurs des bois: "Runners of the woods" who traded furs.</li>
+                        </ul>
+                    </li>
+                    <li>Government: Ruled by a governor-general appointed in Paris. No representative assembly.</li>
+                    <li>Relations with Natives: Best relationship. Did not take large amounts of land or force slavery. Christian Indians were given autonomy. Many still died from disease.</li>
+                </ul>
+            </div>
+            
+            <h3>Dutch Colonization</h3>
+            <div class="note-section">
+                <ul>
+                    <li>Explorer: Henry Hudson (1609).</li>
+                    <li>Settled: Trade posts in New York (New Amsterdam, Albany).</li>
+                    <li>Settlers: Sent few people. Intermarried with Natives and formed alliances.</li>
+                    <li>Innovation: Created the joint-stock company (forerunner to modern corporations; also used by England for Jamestown).</li>
+                    <li>Other Facts:
+                        <ul>
+                            <li>Dominated the early Atlantic slave trade.</li>
+                            <li>Married women retained property rights (unlike in England).</li>
+                            <li>Some religious toleration, but practiced privately, not publicly.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <h3>Test Tips & Synthesis</h3>
+            <div class="note-section">
+                <ul>
+                    <li>Multiple Choice/Short Answer: Be ready for questions on reasons for exploration, characteristics of each colony, and impacts of the Columbian Exchange.</li>
+                    <li>Essay: Likely to involve comparing and contrasting the colonies (e.g., British vs. French).</li>
+                    <li>Synthesis Point (for essays): To earn the point, don't just mention another time period—explain the connection.
+                        <ul>
+                            <li>Example: The argument for colonization to "spread Christianity" (God) was similar to the rationale used by Americans who advocated for spreading Christianity in Asia after the U.S. acquired territories in the Spanish-American War (late 19th/early 20th century).</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>European Colonization (APUSH Period 2_2.2)</h2>
+            <div class="note-section">
+                <p><strong>TOPIC SUMMARY/EVIDENCE/NAMES</strong></p>
+                <p><strong>SPANISH COLONIZATION</strong> Where? First in Western Hemisphere. First permanent NA settlement: St. Augustine, Florida (1565). Region: New Spain. Why? To extract wealth (pillage Aztec/Inca wealth, mine gold/silver). Institutions? Encomienda system for forced labor. Mission system to convert natives to Catholicism. A rigid social hierarchy.</p>
+                
+                <p><strong>1608 New France</strong> Where? Quebec (1608), established by Samuel de Champlain ("father of New France"). Vast territory. Economic Activity? Primarily fur traders. Also Catholic missionaries and soldiers manning forts.</p>
+                
+                <p><strong>Henry Hudson & The Dutch</strong> Henry Hudson was hired by the Dutch East India Company (1609) to find a passage to Asia. His exploration led to Dutch claims. The Dutch established New Amsterdam (1624) as the capital of New Netherlands (parts of modern NY, CT, NJ). It was run by the Dutch West India Company for fur trade economic gain.</p>
+                
+                <p><strong>British vs French</strong> British colonies had a much larger population (~250,000 by 1700). French colonies had very few Europeans (~15,000 by 1700). French relied on alliances and intermarriage with natives for the fur trade. British primarily wanted land and had less interest in integration or trade.</p>
+                
+                <p><strong>Jamestown and More Southern Colonies</strong> Motivations? Economic prosperity and social mobility. Early population was mostly men. Economic Activities? Agriculture (no gold/silver found). Financed by joint stock companies (e.g., Virginia Company).</p>
+                
+                <p><strong>New England and More Northern Colonies</strong> Motivations? Religious freedom (e.g., Puritans who established Plymouth in 1620). More even ratio of men and women. Economic Activities? Implied to be mixed agriculture and trade (though not specified in this clip).</p>
+                
+                <p><strong>Joint Stock Company</strong> A company where investors share the risk and potential profits of a colonial venture (e.g., Virginia Company). This was a primary method for financing British colonies, unlike Spanish crown-funded efforts.</p>
+                
+                <p><strong>English/British attitudes towards Natives</strong> No interest in converting them to religion (unlike Spanish). No sustained trade partnership (unlike French/Dutch). They primarily just wanted the land and preferred that Native Americans move away.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>The Regions of British Colonies (APUSH Period 2) 2.3</h2>
+            <div class="note-section">
+                <p><strong>TOPIC SUMMARY / EVIDENCE / NAMES</strong></p>
+                <p><strong>Chesapeake Region</strong> Where? Who? What? Economic Activity? Where: Virginia and Maryland. Who: Founded by the Virginia Company of London (a joint-stock company). Key figures: Captain John Smith (military discipline), John Rolfe (tobacco). What: First permanent English colony at Jamestown (1607). Initially struggled with starvation and conflict. Economic Activity: Tobacco as the cash crop. Very profitable but labor-intensive.</p>
+                
+                <p><strong>Labor Systems (Overall)</strong> Who does the work? Chesapeake: Initially relied on white indentured servants. First enslaved Africans arrived in 1619. After Bacon's Rebellion (1676), a shift to primarily enslaved African labor. New England: Economy did not require large-scale forced labor. Relied on family labor and free labor for farming and trade. Middle Colonies: Mixed economy used a mix of free labor, family labor, and some enslaved labor. Southern/West Indies: Heavily reliant on enslaved African labor due to plantation economies. Enslaved people were the majority population in South Carolina and the West Indies.</p>
+                
+                <p><strong>New England Region</strong> Who? Why? Mayflower Compact? John Winthrop? Who: Puritans (religious reformers). Pilgrims (a separatist group) were the first to establish Plymouth in 1620. Why: To create a religiously pure "city upon a hill" as an example to the world (led by John Winthrop). Mayflower Compact: Signed by male colonists before landing in 1620. Established a basic government based on majority rule. Economy/Society: Mixed economy of farming and trade. Society was based on small towns and family farms.</p>
+                
+                <p><strong>Middle Colonies</strong> Who? Where? Economic Activities? Where: New York, Pennsylvania, New Jersey. Who: Very diverse population. Founded by a mix of European migrants: English, Dutch, Scots-Irish, Germans, etc. Key figure: William Penn (Quaker) founded Pennsylvania for religious toleration. Society: Known for great cultural, ethnic, and religious diversity and tolerance. Economic Activities: Export economy based on cereal crops (wheat, grain, etc.) – "the breadbasket colonies."</p>
+                
+                <p><strong>Southern Colonies & British West Indies</strong> Economic Activity? Differences? Where: South Carolina, Georgia, and the British West Indies (e.g., Barbados, Jamaica). Economic Activity: Plantation economies exporting staple crops. West Indies: Sugar cane. Southern Colonies: Rice, tobacco, and eventually cotton. Demographics: In the West Indies and South Carolina, enslaved Africans made up the majority of the population.</p>
+                
+                <p><strong>Early self-government?</strong> Reasons for Autonomy: Distance from Britain ("across the pond") and Britain's focus on its own internal affairs. Examples: - New England: Town hall meetings where male church members could participate in decision-making. - Chesapeake: The House of Burgesses in Virginia (a colonial legislature made up of the elite planter class). Big Idea: Colonies developed unique, self-governing institutions that were unusually democratic for the era, leading to distinct societies under loose British control until 1763.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>APUSH Notes Repository - Complete Collection</p>
+        <p>All information preserved exactly as provided without summarization</p>
+    </footer>
+</body>
+</html>
